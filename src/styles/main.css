@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  color: #333;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  height: 60px;
+  padding: 0 20px;
+
+  background: linear-gradient(90deg, #1e90ff, #6a5acd);
+}
+
+/* CENTER TITLE */
+.nav-title {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* NAV BUTTONS (BACK + LOGOUT SAME STYLE) */
+.nav-btn {
+  background: transparent;
+  border: 1.5px solid white;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+
+  width: auto;
+  flex: 0;
+}
+
+/* HOVER EFFECT (same as your back button) */
+.nav-btn:hover {
+  background: white;
+  color: #667eea;
+}
+
+/* ================= BACK BUTTON (optional if used outside navbar) ================= */
+.back-btn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+
+  padding: 6px 14px;
+  font-size: 14px;
+
+  background: rgba(255, 255, 255, 0.2);
+  border: 1.5px solid white;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.back-btn:hover {
+  background: white;
+  color: #667eea;
+}
+
+/* ================= CONTAINER ================= */
+.dashboard-container {
+  padding: 40px 20px;
+}
+
+/* ================= CARD ================= */
+.card {
+  background: white;
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+  border-radius: 16px;
+}
+
+.card h3 {
+  color: #667eea;
+  margin-bottom: 20px;
+}
+
+/* ================= INPUTS ================= */
+.card input,
+.card select {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+}
+
+/* ================= BUTTON ================= */
+.card button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* ================= TABLE ================= */
+.incident-table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+.incident-table th {
+  background: #667eea;
+  color: white;
+  padding: 12px;
+}
+
+.incident-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.incident-table button {
+  background: green;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+/* ================= STATUS COLORS ================= */
+.status-warning {
+  color: orange;
+  font-weight: bold;
+}
+
+.status-parent-call {
+  color: #ff9800;
+  font-weight: bold;
+}
+
+.status-suspension {
+  color: red;
+  font-weight: bold;
+}
+
+.status-resolved {
+  color: green;
+  font-weight: bold;
+}
+
+.status-pending {
+  color: gray;
+  font-weight: bold;
+}
+
+/* Dropdown */
+.status-dropdown {
+  padding: 5px 8px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+/* Delete button */
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin-left: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
+
+.delete-btn {
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #d9363e;
+}
